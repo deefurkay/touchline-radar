@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:29:14.184932+00:00",
+  "generated_at": "2026-11-30T09:03:44.611286+00:00",
   "coverage_note": "Recent candidate recruitment posts from public search-indexed results. Search query text is never used to classify a result. Results older than 180 days are excluded. Club-specific searches cover publicly indexed Facebook, Instagram and X posts where search engines expose them; this is not direct platform API access and cannot see every post. Every lead remains unverified; confirm the original post, club, team level and base within 10 miles of Shawlands. Direct social APIs run when their GitHub secrets and platform approvals are configured.",
   "query_count": 152,
   "club_watchlist_count": 34,
@@ -9,9 +9,13 @@
     "public indexed X posts",
     "club websites and news"
   ],
-  "raw_result_count": 3519,
+  "raw_result_count": 3379,
   "result_count": 9,
   "errors": [
+    {
+      "query": "\"U18\" football coach wanted Glasgow OR Renfrewshire OR Paisley",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "source": "Petershill FC official website",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
@@ -62,7 +66,7 @@
       "published": "Thu, 29 Oct 2026 07:01:52 GMT",
       "snippet": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with &nbsp;&nbsp; Facebook",
       "source": "Facebook",
-      "query": "site:facebook.com \"BSC Glasgow\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "query": "site:facebook.com football \"U20\" coach Glasgow",
       "club": "BSC Glasgow",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Club watchlist"
@@ -106,7 +110,7 @@
       "published": "Mon, 26 Oct 2026 18:03:35 GMT",
       "snippet": "GLASGOW CLAN APPOINT JACK SKILLE AS NEW HEAD COACH &nbsp;&nbsp; Glasgow Clan",
       "source": "Glasgow Clan",
-      "query": "\"assistant coach\" football vacancy Glasgow OR Renfrewshire OR Paisley",
+      "query": "\"head coach\" football vacancy Glasgow OR Renfrewshire OR Paisley",
       "club": "",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Public indexed search"
@@ -128,5 +132,5 @@
     "facebook": "not configured (requires approved Meta access, META_ACCESS_TOKEN and META_PAGE_IDS)",
     "instagram": "not configured (requires Meta approval, INSTAGRAM_USER_ID and META_ACCESS_TOKEN)"
   },
-  "social_api_checked_at": "2026-11-29T08:29:14.269514+00:00"
+  "social_api_checked_at": "2026-11-30T09:03:44.690836+00:00"
 }
