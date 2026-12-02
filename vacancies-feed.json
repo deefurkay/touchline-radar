@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:07:21.908699+00:00",
+  "generated_at": "2026-12-02T10:01:11.279578+00:00",
   "coverage_note": "Recent candidate recruitment posts from public search-indexed results. Search query text is never used to classify a result. Results older than 180 days are excluded. Club-specific searches cover publicly indexed Facebook, Instagram and X posts where search engines expose them; this is not direct platform API access and cannot see every post. Every lead remains unverified; confirm the original post, club, team level and base within 10 miles of Shawlands. Direct social APIs run when their GitHub secrets and platform approvals are configured.",
   "query_count": 152,
   "club_watchlist_count": 34,
@@ -9,7 +9,7 @@
     "public indexed X posts",
     "club websites and news"
   ],
-  "raw_result_count": 3465,
+  "raw_result_count": 3426,
   "result_count": 9,
   "errors": [
     {
@@ -46,10 +46,10 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "FIRST TEAM MANAGER | APPLICATIONS OPEN Saint Anthony’s FC are inviting applications for the position of First Team Manager. Based at McKenna Park in Greater Govan and competing in the West of Scotland Football League Third Division, we’re lookin - Facebook",
+      "title": "FIRST TEAM MANAGER | APPLICATIONS OPEN\n\nSaint Anthony’s FC are inviting applications for the position of First Team Manager.\n\nBased at McKenna Park in Greater Govan  and competing in the West of Scotland Football League Third Division, we’re looking for an ambitious coach to help shape the next chapter of the Ants.\n\nWe want someone who can develop players of all ages, build an organised and competitive team, and create strong relationships with players and coaching staff.\n\nApplications are welcomed from established managers and coaches ready to take their first step into senior management. Evidence of improving players and supporting their progression is particularly important to us.\n\nThis is a voluntary role. Training takes place on Mondays and Wednesdays at Dennis Donnelly Park, Corkerhill 8:00–9:30pm.\n\nTo apply, send your football CV and a short covering statement outlining your approach and interest in the role to:\n\napplications@theants.co.uk\n\nClosing date: Sunday 15 November 2026. - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVEJjYU9aaGItUWpqMk1ZZHNibndEU3h2QTJycng2TWVPeXlMM25aWHNTSTRvdWYtTzRuOS03SDFtZjNSYTJJanZ4VUc0UXlNaTdUcEdPYUJNQjJxaXhMamN1N1ItVC1Gd2JxeFlGVzhwS0dlSjAwZllaM00zU0FYVG8wVWFHRUtIQlNDUlk5UFoyYmlyY1RkSHhVQXdXRnN3U2Jhc2JKX1JEWC1ucUI5YWVycWpjWHk2ZlRDektTOFJuN2Q5YTRyVjUxZGY2OFdJcDRzbUFwV3QzNjJwTmc?oc=5",
       "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "snippet": "FIRST TEAM MANAGER | APPLICATIONS OPEN Saint Anthony’s FC are inviting applications for the position of First Team Manager. Based at McKenna Park in Greater Govan and competing in the West of Scotland Football League Third Division, we’re lookin &nbsp;&nbsp; Facebook",
+      "snippet": "FIRST TEAM MANAGER | APPLICATIONS OPEN Saint Anthony’s FC are inviting applications for the position of First Team Manager. Based at McKenna Park in Greater Govan and competing in the West of Scotland Football League Third Division, we’re looking for an ambitious coach to help shape the next chapter of the Ants. We want someone who can develop players of all ages, build an organised and competitive team, and create strong relationships with players and coaching staff. Applications are welcomed f",
       "source": "Facebook",
       "query": "site:facebook.com football \"manager wanted\" Glasgow club",
       "club": "",
@@ -57,12 +57,12 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with - Facebook",
+      "title": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED!\n\nBSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park.\n\n🌟 What's on offer?\n\n✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme.\n\n✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential.\n\n📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more!\n\n💙💛 Be part of the future of goalkeeping at BSC Glasgow! \n\n#BSCGlasgow #Glasgow #GoalkeepingCoach #FootballJobs #CoachRecruitment - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcS1ITWI1RFk5elJ2Z1c2U3BRckEzWm1jUE16QzRQdklidzUtX1ZHMVhCYVFzQW9EVGVLdUE5QUhZaFlPX01pM3J6YW5OQjNGeElGMWtVdGF1aTZjTUhyTTlwdkQ0T0Z3LWlwSFdZOUFnMHBOdk56S25fTTJ0U0gweWgycFlVeDUtNDBVbVh1RUZramVTMGh1eGh6ZzlxaXp1eHNhaDFtLVZpZ2RSbkVXNVo2SHdXU0J0M21CZHBoazRDY2JaZDgya2ZDOWZNNVhjVW5MU0xyMEdDOXhnbUE?oc=5",
       "published": "Thu, 29 Oct 2026 07:01:52 GMT",
-      "snippet": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with &nbsp;&nbsp; Facebook",
+      "snippet": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme. ✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential. 📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more! 💙💛 Be part of the futur",
       "source": "Facebook",
-      "query": "site:facebook.com football \"U20\" coach Glasgow",
+      "query": "site:facebook.com \"BSC Glasgow\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
       "club": "BSC Glasgow",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Club watchlist"
@@ -79,21 +79,21 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "⚽ WE'RE RECRUITING! | Induction & Coach Support Coordinator\n\nWant to make a real difference at BSC Glasgow?\n\nWe're looking for a friendly, organised volunteer to help welcome new volunteers and coaches into the club, making sure they feel supported and confident as they get started.\n\nYou don't need to be a football expert. Just a willingness to help people, a bit of organisation and a positive attitude!\n\nWhat's involved?\n\n✅ Helping onboard new volunteers and coaches\n✅ Providing support with the SFA COMET system\n✅ A flexible role to fit around your availability\n✅ Training and guidance provided\n\nWhether you can give a little time or a little more, your contribution will be valued.\n\n📩 Interested? Get in touch today! : mail@bscglasgow.co.uk - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1lTajQtSm5hLXVuR3YzeTJTRWM2VEFPU3RvSFZnVUZwNzZpX3oxRlR1UkxjZERVa1lNcS05Q2p3M3p5c0lRdXM3dVFqOTEwSVQ1dlJiZXZrVHJsUWY2VFFMM2dyTkxWejdtMVRNQTNUZXJyd1hYSWxfZTFUMjdhVlJOMUlOYVR0MVdLdUtOZVA1NEpBUWwtRDhhUlhwVWtYSW94Rjdnc2RDbG1LdmpaZ1YwQXZ6c0Q4UlNRUEtZR0E1dUt0UFhHenI5SzBkSlhGdFdXX1FKaFlkQ0swT2c?oc=5",
-      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "snippet": "⚽ WE'RE RECRUITING! | Induction & Coach Support Coordinator Want to make a real difference at BSC Glasgow? We're looking for a friendly, organised volunteer to help welcome new volunteers and coaches into the club, making sure they feel supported and confident as they get started. You don't need to be a football expert. Just a willingness to help people, a bit of organisation and a positive attitude! What's involved? ✅ Helping onboard new volunteers and coaches ✅ Providing support with the SFA C",
+      "title": "New Ross Celtic First Team are back in the Premier Division this coming season. \n\nPre season will start on Wednsday 15th of July at 7pm. \n\nIf you believe you have what it takes to be a part of our winning squad from last season and bring us to another level please contact our head coach Bryan Mullett or message this page. \n\nThe first team are also looking for coaches to join our coaching staff and a First Aid official.\n\nRelevant qualifications needed to be a part of our coaching team and any courses undertaken for the role will be reimbursed by the club. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLWZ6TzFfdU5uYS1Va2tIZldqeTk1SlFGdlZxOG9kcXdzb05WTGc4MVJWdXFxVjZZRUcwZUVzbVc0U1VDTVNmOTF2bXhYRE9zTlJhSzJlb21VT0ZReE1SWGZvemdyNkgzMk9LUGJ3SU1JbjFGRmo0WmpBM3dQU0plMG85TE16dWIySnBfN3J1QW5vS0txdXBlbDZPN1RlZmV6WGVMampKaXlXclZWY0ZUMURCLTVtSWpUXzFoVDRQVHl6NENpaFQ3SHF6Q0wzNGJ6X1hqcy1FOTRvVVk?oc=5",
+      "published": "Sun, 05 Jul 2026 07:00:00 GMT",
+      "snippet": "New Ross Celtic First Team are back in the Premier Division this coming season. Pre season will start on Wednsday 15th of July at 7pm. If you believe you have what it takes to be a part of our winning squad from last season and bring us to another level please contact our head coach Bryan Mullett or message this page. The first team are also looking for coaches to join our coaching staff and a First Aid official. Relevant qualifications needed to be a part of our coaching team and any courses un",
       "source": "Facebook",
-      "query": "site:facebook.com \"BSC Glasgow\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
-      "club": "BSC Glasgow",
+      "query": "site:facebook.com \"Rossvale FC\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "club": "",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Club watchlist"
+      "discovery_method": "Public indexed search"
     },
     {
-      "title": "👤 U19s head coach departs ⚽️ Lucas Clearie's form 🏆 Scottish Youth Cup progression Josh McCafferty rounds up the latest developments from Celtic's academy. ⤵️ 🔗 https://www.celticway.co.uk/interviews/26581793.state-celtic-youth-19s-coach-departs-stri - Facebook",
+      "title": "👤 U19s head coach departs\n⚽️ Lucas Clearie's form\n🏆 Scottish Youth Cup progression\n\nJosh McCafferty rounds up the latest developments from Celtic's academy. ⤵️\n\n🔗 https://www.celticway.co.uk/interviews/26581793.state-celtic-youth-19s-coach-departs-striker-makes-waves/ - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVEdNOVM0SXg2QUZlMTV2bENta2t3T1B1WHhqUEE3WVBvbFJidUtlYXRuakowRS1YNGxSWWtzUVJhcHFkbUxFY3d3bnJ6Wk51X2MxWllYdW9sVC1QQUtBNERZVVlFdnBTX05CZUFBLXl1c1RRNEwwZEV5V2dOaXBKZ0FaT2JuVWxlYjdRT3NPZ21aYU80eUt4Vmg1b0ZfOWpYVnJCM1R1UmY4VmRIdW05OXFrcURJZ1dZT3cya0ZtbjZRWjBsVTZUdEJUaU1Md1VIRWo5SnJ3cEQ?oc=5",
       "published": "Sat, 26 Sep 2026 07:00:00 GMT",
-      "snippet": "👤 U19s head coach departs ⚽️ Lucas Clearie's form 🏆 Scottish Youth Cup progression Josh McCafferty rounds up the latest developments from Celtic's academy. ⤵️ 🔗 https://www.celticway.co.uk/interviews/26581793.state-celtic-youth-19s-coach-departs-stri &nbsp;&nbsp; Facebook",
+      "snippet": "👤 U19s head coach departs ⚽️ Lucas Clearie's form 🏆 Scottish Youth Cup progression Josh McCafferty rounds up the latest developments from Celtic's academy. ⤵️ 🔗 https://www.celticway.co.uk/interviews/26581793.state-celtic-youth-19s-coach-departs-striker-makes-waves/ &nbsp;&nbsp; Facebook",
       "source": "Facebook",
       "query": "site:facebook.com \"Celtic FC Academy\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
       "club": "",
@@ -106,7 +106,7 @@
       "published": "Mon, 26 Oct 2026 18:03:35 GMT",
       "snippet": "GLASGOW CLAN APPOINT JACK SKILLE AS NEW HEAD COACH &nbsp;&nbsp; Glasgow Clan",
       "source": "Glasgow Clan",
-      "query": "\"head coach\" football vacancy Glasgow OR Renfrewshire OR Paisley",
+      "query": "\"assistant coach\" football vacancy Glasgow OR Renfrewshire OR Paisley",
       "club": "",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Public indexed search"
@@ -128,5 +128,5 @@
     "facebook": "not configured (requires approved Meta access, META_ACCESS_TOKEN and META_PAGE_IDS)",
     "instagram": "not configured (requires Meta approval, INSTAGRAM_USER_ID and META_ACCESS_TOKEN)"
   },
-  "social_api_checked_at": "2026-12-01T10:07:21.977170+00:00"
+  "social_api_checked_at": "2026-12-02T10:01:11.347483+00:00"
 }
