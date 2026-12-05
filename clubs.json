@@ -790,7 +790,7 @@
     "centre": "Shawlands Cross, Glasgow",
     "radius_miles": 10.0,
     "method": "Straight-line distance from Shawlands Cross to the geocoded training venue; home ground is used only as a clearly labelled proxy where no precise training venue is recorded.",
-    "checked_at": "2026-12-04T08:46:11.313749+00:00",
+    "checked_at": "2026-12-05T16:29:47.830159+00:00",
     "provider": "OpenStreetMap Nominatim"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:47:24.495966+00:00",
+  "generated_at": "2026-12-05T16:31:03.007768+00:00",
   "coverage_note": "Recent candidate recruitment posts from public search-indexed results. Search query text is never used to classify a result. Results older than 180 days are excluded. Club-specific searches cover publicly indexed Facebook, Instagram and X posts where search engines expose them; this is not direct platform API access and cannot see every post. Every lead remains unverified; confirm the original post, club, team level and base within 10 miles of Shawlands. Direct social APIs run when their GitHub secrets and platform approvals are configured.",
   "query_count": 152,
   "club_watchlist_count": 34,
@@ -9,8 +9,8 @@
     "public indexed X posts",
     "club websites and news"
   ],
-  "raw_result_count": 3744,
-  "result_count": 9,
+  "raw_result_count": 4338,
+  "result_count": 12,
   "errors": [
     {
       "source": "Petershill FC official website",
@@ -35,10 +35,10 @@
       "distance_miles": null
     },
     {
-      "title": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED!\n\nBSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park.\n\n🌟 What's on offer?\n\n✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme.\n\n✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential.\n\n📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more!\n\n💙💛 Be part of the future of goalkeeping at BSC Glasgow! \n\n#BSCGlasgow #Glasgow #GoalkeepingCoach #FootballJobs #CoachRecruitment - Facebook",
+      "title": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeE5hRW4tLTl6a0lFa09pVXZsQlVpUVltX202NGh4SkNLeTVMdUtPdVM5WWhINTNFc0JvM2JnSkRQZkhPeFpKM045LTh3c2tsYVdtczNYemo2YUhHTDg4SG9RVnloT0pnUVBJM1IwQjA0T3drQklZOUJJQmg4VzhBZnptdlBHODdGZ1ZUT003UFkxSjNXcWFhOFVieTB2MUNIeE1FU19LaWtBcWw2NHQydTJRRUhOOF84MGx4NEYxUHVCaWV0UktuQkcyUXlNX2JDV0FTeFFqS05YdGtw?oc=5",
       "published": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "snippet": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme. ✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential. 📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more! 💙💛 Be part of the futur",
+      "snippet": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with &nbsp;&nbsp; Facebook",
       "source": "Facebook",
       "query": "site:facebook.com \"BSC Glasgow\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
       "club": "BSC Glasgow",
@@ -57,15 +57,37 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "FIRST TEAM MANAGER | APPLICATIONS OPEN Saint Anthony’s FC are inviting applications for the position of First Team Manager. Based at McKenna Park in Greater Govan and competing in the West of Scotland Football League Third Division, we’re lookin - Facebook",
+      "title": "FIRST TEAM MANAGER | APPLICATIONS OPEN\n\nSaint Anthony’s FC are inviting applications for the position of First Team Manager.\n\nBased at McKenna Park in Greater Govan  and competing in the West of Scotland Football League Third Division, we’re looking for an ambitious coach to help shape the next chapter of the Ants.\n\nWe want someone who can develop players of all ages, build an organised and competitive team, and create strong relationships with players and coaching staff.\n\nApplications are welcomed from established managers and coaches ready to take their first step into senior management. Evidence of improving players and supporting their progression is particularly important to us.\n\nThis is a voluntary role. Training takes place on Mondays and Wednesdays at Dennis Donnelly Park, Corkerhill 8:00–9:30pm.\n\nTo apply, send your football CV and a short covering statement outlining your approach and interest in the role to:\n\napplications@theants.co.uk\n\nClosing date: Sunday 15 November 2026. - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdmVaN0pqMzUtUFhYWS1VQkhDaE9mVmFSQWc0ODFGd3dVeFJ6RGRUeWZSbjJLNEF2NzRLWDE2LVdDTHh2NndGVjUxUTRBdjNLelBWQmltNG1ZdVc1c3J6VzlQM1F4S2RSV1l2Ym11MWJZOFdwVzh5MlpMUy1IMHNrbTRmeHloWU9wQjhyYU83TnhnNHB2My02ekJiSXlIR0ZtU1RPRXVxQzk2akc1Sm4yY0pTY1hKNmFuRDVvcDRNcjVpWVZjVlJ6dXhLclhvUFB1TUptRFVDLXVIaHpySXc?oc=5",
       "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "snippet": "FIRST TEAM MANAGER | APPLICATIONS OPEN Saint Anthony’s FC are inviting applications for the position of First Team Manager. Based at McKenna Park in Greater Govan and competing in the West of Scotland Football League Third Division, we’re lookin &nbsp;&nbsp; Facebook",
+      "snippet": "FIRST TEAM MANAGER | APPLICATIONS OPEN Saint Anthony’s FC are inviting applications for the position of First Team Manager. Based at McKenna Park in Greater Govan and competing in the West of Scotland Football League Third Division, we’re looking for an ambitious coach to help shape the next chapter of the Ants. We want someone who can develop players of all ages, build an organised and competitive team, and create strong relationships with players and coaching staff. Applications are welcomed f",
       "source": "Facebook",
       "query": "site:facebook.com football \"manager wanted\" Glasgow club",
       "club": "",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Public indexed search"
+    },
+    {
+      "title": "What Eddie Howe previously said about Celtic manager's job as he leaves Newcastle United - 67 Hail Hail",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEl4b3BYQXlGZ3lndkZEbmhGR05YX0FiVHF2OGRYbks5N2MwNFdXakdHTWxPRW1rTmF4VDRPMm9ySzBOc1ZKZVZScVBuNUpOSDNBQVlGeV83OWg2alJjTjRDN3dUUFgxT0tVVW03aFZFR2FkZFZmY0RLWk4xX3FIamVwbzhnNy1UNW9KWmFXd2FIQ050T2o1NGZxOWdONXJxa2dFLWVTNzRIQ3hsN3FnXzRDSGxRS24tbHp4Rw?oc=5",
+      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
+      "snippet": "What Eddie Howe previously said about Celtic manager's job as he leaves Newcastle United &nbsp;&nbsp; 67 Hail Hail",
+      "source": "67 Hail Hail",
+      "query": "\"Celtic\" academy coach vacancy Glasgow",
+      "club": "",
+      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
+      "discovery_method": "Public indexed search"
+    },
+    {
+      "title": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED!\n\nBSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park.\n\n🌟 What's on offer?\n\n✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme.\n\n✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential.\n\n📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more!\n\n💙💛 Be part of the future of goalkeeping at BSC Glasgow! \n\n#BSCGlasgow #Glasgow #GoalkeepingCoach #FootballJobs #CoachRecruitment - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcS1ITWI1RFk5elJ2Z1c2U3BRckEzWm1jUE16QzRQdklidzUtX1ZHMVhCYVFzQW9EVGVLdUE5QUhZaFlPX01pM3J6YW5OQjNGeElGMWtVdGF1aTZjTUhyTTlwdkQ0T0Z3LWlwSFdZOUFnMHBOdk56S25fTTJ0U0gweWgycFlVeDUtNDBVbVh1RUZramVTMGh1eGh6ZzlxaXp1eHNhaDFtLVZpZ2RSbkVXNVo2SHdXU0J0M21CZHBoazRDY2JaZDgya2ZDOWZNNVhjVW5MU0xyMEdDOXhnbUE?oc=5",
+      "published": "Thu, 29 Oct 2026 07:01:52 GMT",
+      "snippet": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme. ✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential. 📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more! 💙💛 Be part of the futur",
+      "source": "Facebook",
+      "query": "site:facebook.com football \"U20\" coach Glasgow",
+      "club": "BSC Glasgow",
+      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
+      "discovery_method": "Club watchlist"
     },
     {
       "title": "🚨 VACANCY: General Manager GSC Auldhouse Foundation - the charity behind Scotland's largest grassroots football club - are hiring a new General Manager ⤵️ 🕰️ Full time 💰 Salary dependent on experience 🗓️ Deadline: 15 Oct ➡️ More details and app - Facebook",
@@ -79,21 +101,10 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "New Ross Celtic First Team are back in the Premier Division this coming season. \n\nPre season will start on Wednsday 15th of July at 7pm. \n\nIf you believe you have what it takes to be a part of our winning squad from last season and bring us to another level please contact our head coach Bryan Mullett or message this page. \n\nThe first team are also looking for coaches to join our coaching staff and a First Aid official.\n\nRelevant qualifications needed to be a part of our coaching team and any courses undertaken for the role will be reimbursed by the club. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLWZ6TzFfdU5uYS1Va2tIZldqeTk1SlFGdlZxOG9kcXdzb05WTGc4MVJWdXFxVjZZRUcwZUVzbVc0U1VDTVNmOTF2bXhYRE9zTlJhSzJlb21VT0ZReE1SWGZvemdyNkgzMk9LUGJ3SU1JbjFGRmo0WmpBM3dQU0plMG85TE16dWIySnBfN3J1QW5vS0txdXBlbDZPN1RlZmV6WGVMampKaXlXclZWY0ZUMURCLTVtSWpUXzFoVDRQVHl6NENpaFQ3SHF6Q0wzNGJ6X1hqcy1FOTRvVVk?oc=5",
-      "published": "Sun, 05 Jul 2026 07:00:00 GMT",
-      "snippet": "New Ross Celtic First Team are back in the Premier Division this coming season. Pre season will start on Wednsday 15th of July at 7pm. If you believe you have what it takes to be a part of our winning squad from last season and bring us to another level please contact our head coach Bryan Mullett or message this page. The first team are also looking for coaches to join our coaching staff and a First Aid official. Relevant qualifications needed to be a part of our coaching team and any courses un",
-      "source": "Facebook",
-      "query": "site:facebook.com \"Rossvale FC\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
-      "club": "",
-      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Public indexed search"
-    },
-    {
-      "title": "👤 U19s head coach departs\n⚽️ Lucas Clearie's form\n🏆 Scottish Youth Cup progression\n\nJosh McCafferty rounds up the latest developments from Celtic's academy. ⤵️\n\n🔗 https://www.celticway.co.uk/interviews/26581793.state-celtic-youth-19s-coach-departs-striker-makes-waves/ - Facebook",
+      "title": "👤 U19s head coach departs ⚽️ Lucas Clearie's form 🏆 Scottish Youth Cup progression Josh McCafferty rounds up the latest developments from Celtic's academy. ⤵️ 🔗 https://www.celticway.co.uk/interviews/26581793.state-celtic-youth-19s-coach-departs-stri - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVEdNOVM0SXg2QUZlMTV2bENta2t3T1B1WHhqUEE3WVBvbFJidUtlYXRuakowRS1YNGxSWWtzUVJhcHFkbUxFY3d3bnJ6Wk51X2MxWllYdW9sVC1QQUtBNERZVVlFdnBTX05CZUFBLXl1c1RRNEwwZEV5V2dOaXBKZ0FaT2JuVWxlYjdRT3NPZ21aYU80eUt4Vmg1b0ZfOWpYVnJCM1R1UmY4VmRIdW05OXFrcURJZ1dZT3cya0ZtbjZRWjBsVTZUdEJUaU1Md1VIRWo5SnJ3cEQ?oc=5",
       "published": "Sat, 26 Sep 2026 07:00:00 GMT",
-      "snippet": "👤 U19s head coach departs ⚽️ Lucas Clearie's form 🏆 Scottish Youth Cup progression Josh McCafferty rounds up the latest developments from Celtic's academy. ⤵️ 🔗 https://www.celticway.co.uk/interviews/26581793.state-celtic-youth-19s-coach-departs-striker-makes-waves/ &nbsp;&nbsp; Facebook",
+      "snippet": "👤 U19s head coach departs ⚽️ Lucas Clearie's form 🏆 Scottish Youth Cup progression Josh McCafferty rounds up the latest developments from Celtic's academy. ⤵️ 🔗 https://www.celticway.co.uk/interviews/26581793.state-celtic-youth-19s-coach-departs-stri &nbsp;&nbsp; Facebook",
       "source": "Facebook",
       "query": "site:facebook.com \"Celtic FC Academy\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
       "club": "",
@@ -121,6 +132,28 @@
       "club": "",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Public indexed search"
+    },
+    {
+      "title": "Job Alert: Lead Coach of Football Development, Caledonian Braves F.C (Scotland)\n\nCaledonian Braves FC is seeking an ambitious, motivated and forward-thinking coach to lead our U20 and Edusport programmes as part of our expanding player development pathway.\n\nAPPLY HERE: https://www.allenaremania.com/2026/06/job-alert-lead-coach-of-football-development-caledonian-braves-f-c-scotland/\n\nBased at Alliance Park, Motherwell, this is an exciting opportunity to play a key role in developing the next generation of players within one of Scotland’s most progressive football environments. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR2tZNlJhSW9rMmJ5TEpjdVRrck9HSzhNRDM1QjlCci1QZVg2YXFXcUYtSnp2cjhaT0FNby1RSGJmSDNIVkhPWXZwQTQyWk1PN1pEZlNwTXJYLXI2dkRwU0xoZnh0c09hNzdIVlZvTGZoVGk4bnJkdndMeTNBRlZNQ2JVaDh1NUZXdXY2X0VqRE1LMTYwLTN1ajAzaTcwRzdJSWRCSmxqaUlqc2pzS2JMRGpsTXI3Z1laSENUOU8yZUU2ZjFDXzZqSnAtNWZ2d0R6MUNHMmR2T3NxWGk2QkI3dlRxbFpyZw?oc=5",
+      "published": "Mon, 06 Jul 2026 07:00:00 GMT",
+      "snippet": "Job Alert: Lead Coach of Football Development, Caledonian Braves F.C (Scotland) Caledonian Braves FC is seeking an ambitious, motivated and forward-thinking coach to lead our U20 and Edusport programmes as part of our expanding player development pathway. APPLY HERE: https://www.allenaremania.com/2026/06/job-alert-lead-coach-of-football-development-caledonian-braves-f-c-scotland/ Based at Alliance Park, Motherwell, this is an exciting opportunity to play a key role in developing the next generat",
+      "source": "Facebook",
+      "query": "site:facebook.com football \"U20\" coach Glasgow",
+      "club": "",
+      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
+      "discovery_method": "Public indexed search"
+    },
+    {
+      "title": "⚫⚪ GLASGOW VALE FC 2015s – PLAYERS & COACHES WANTED 🔴⚫\n\nWe're looking to add players (all positions) and coaches to our established high development level 2015 squad as they move into 9-a-side football.\n\nFollowing the unexpected departure of coaches and some players, we have exciting opportunities to join an established team - some of whom have played together 2/3 years.\n\nWe need: \n\n⚽ All playing positions considered 📋 Coaches of all experience levels welcome 🎓 Coaching badges & First Aid training funded ✅ Support with PVG applications\n\nTraining: Monday & Wednesday\nMatches: Saturdays (subject to coach preference)\n\nIf you'd like to be part of an ambitious grassroots club, message Glasgow Vale FC for more information. ⚫⚪🔴\n\nBluevale Community Club \n#grassrootsfootball #community - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYUhPb2FpMUpyV3BEemU3RGRZV09qbzdaV2RlN25IZ1FjWGxSaGJVUU16R3pZUnlTSzkwMUs3UTJnQkZ1VnNCZUV4NF9WekE0LTNpRlpNMkdabkptcjQ4X3cxT0FHWXl0ZUxIQUpxUkE3Y1lqN2lHUzBYX0VObFVlMzlRaVBBWVNyZWJYOHAxa2RyYTYwTmwtb2xITURhaENKbkNSeGRRcS1pS0p2cmQtdXFTVXVJNGxZY2xWeWJObFpXSy1ldGlhQTVhWDlMUDZLMlhnZlFrNnFsS3lQUUdv?oc=5",
+      "published": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "snippet": "⚫⚪ GLASGOW VALE FC 2015s – PLAYERS & COACHES WANTED 🔴⚫ We're looking to add players (all positions) and coaches to our established high development level 2015 squad as they move into 9-a-side football. Following the unexpected departure of coaches and some players, we have exciting opportunities to join an established team - some of whom have played together 2/3 years. We need: ⚽ All playing positions considered 📋 Coaches of all experience levels welcome 🎓 Coaching badges & First Aid training fu",
+      "source": "Facebook",
+      "query": "site:facebook.com football \"U20\" coach Glasgow",
+      "club": "",
+      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
+      "discovery_method": "Public indexed search"
     }
   ],
   "social_api_status": {
@@ -128,5 +161,5 @@
     "facebook": "not configured (requires approved Meta access, META_ACCESS_TOKEN and META_PAGE_IDS)",
     "instagram": "not configured (requires Meta approval, INSTAGRAM_USER_ID and META_ACCESS_TOKEN)"
   },
-  "social_api_checked_at": "2026-12-04T08:47:24.562078+00:00"
+  "social_api_checked_at": "2026-12-05T16:31:03.075156+00:00"
 }
