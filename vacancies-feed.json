@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:31:37.320180+00:00",
+  "generated_at": "2026-12-12T00:44:16.179103+00:00",
   "coverage_note": "Recent candidate recruitment posts from public search-indexed results. Search query text is never used to classify a result. Results older than 180 days are excluded. Club-specific searches cover publicly indexed Facebook, Instagram and X posts where search engines expose them; this is not direct platform API access and cannot see every post. Every lead remains unverified; confirm the original post, club, team level and base within 10 miles of Shawlands. Direct social APIs run when their GitHub secrets and platform approvals are configured.",
   "query_count": 152,
   "club_watchlist_count": 34,
@@ -9,20 +9,12 @@
     "public indexed X posts",
     "club websites and news"
   ],
-  "raw_result_count": 4327,
-  "result_count": 12,
+  "raw_result_count": 4368,
+  "result_count": 13,
   "errors": [
     {
-      "query": "site:facebook.com \"St Mirren FC Youth Academy\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"St Mirren Youth FC\" (coach OR manager OR vacancy OR wanted)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"The W Academy\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Little Dynamos Football official website",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Petershill FC official website",
@@ -64,6 +56,17 @@
       "snippet": "FIRST TEAM MANAGER | APPLICATIONS OPEN Saint Anthony’s FC are inviting applications for the position of First Team Manager. Based at McKenna Park in Greater Govan and competing in the West of Scotland Football League Third Division, we’re looking for an ambitious coach to help shape the next chapter of the Ants. We want someone who can develop players of all ages, build an organised and competitive team, and create strong relationships with players and coaching staff. Applications are welcomed f",
       "source": "Facebook",
       "query": "site:facebook.com football \"manager wanted\" Glasgow club",
+      "club": "",
+      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
+      "discovery_method": "Public indexed search"
+    },
+    {
+      "title": "What Eddie Howe previously said about Celtic manager's job as he leaves Newcastle United - 67 Hail Hail",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEl4b3BYQXlGZ3lndkZEbmhGR05YX0FiVHF2OGRYbks5N2MwNFdXakdHTWxPRW1rTmF4VDRPMm9ySzBOc1ZKZVZScVBuNUpOSDNBQVlGeV83OWg2alJjTjRDN3dUUFgxT0tVVW03aFZFR2FkZFZmY0RLWk4xX3FIamVwbzhnNy1UNW9KWmFXd2FIQ050T2o1NGZxOWdONXJxa2dFLWVTNzRIQ3hsN3FnXzRDSGxRS24tbHp4Rw?oc=5",
+      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
+      "snippet": "What Eddie Howe previously said about Celtic manager's job as he leaves Newcastle United &nbsp;&nbsp; 67 Hail Hail",
+      "source": "67 Hail Hail",
+      "query": "\"Celtic\" academy coach vacancy Glasgow",
       "club": "",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Public indexed search"
@@ -173,5 +176,5 @@
     "facebook": "not configured (requires approved Meta access, META_ACCESS_TOKEN and META_PAGE_IDS)",
     "instagram": "not configured (requires Meta approval, INSTAGRAM_USER_ID and META_ACCESS_TOKEN)"
   },
-  "social_api_checked_at": "2026-12-11T00:31:37.399982+00:00"
+  "social_api_checked_at": "2026-12-12T00:44:16.238606+00:00"
 }
