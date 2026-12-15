@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:01:25.037621+00:00",
+  "generated_at": "2026-12-15T03:58:06.201938+00:00",
   "coverage_note": "Recent candidate recruitment posts from public search-indexed results. Search query text is never used to classify a result. Results older than 180 days are excluded. Club-specific searches cover publicly indexed Facebook, Instagram and X posts where search engines expose them; this is not direct platform API access and cannot see every post. Every lead remains unverified; confirm the original post, club, team level and base within 10 miles of Shawlands. Direct social APIs run when their GitHub secrets and platform approvals are configured.",
   "query_count": 152,
   "club_watchlist_count": 34,
@@ -9,15 +9,19 @@
     "public indexed X posts",
     "club websites and news"
   ],
-  "raw_result_count": 4437,
-  "result_count": 14,
+  "raw_result_count": 4464,
+  "result_count": 13,
   "errors": [
     {
-      "query": "\"seeking a manager\" WOSFL Glasgow",
+      "query": "\"Stamperland FC\" coach required",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "query": "\"Park Villa Boys Club\" coach vacancy Glasgow",
+      "query": "\"manager departs\" WOSFL club",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"1st Touch Football\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -92,7 +96,7 @@
       "published": "Thu, 29 Oct 2026 07:01:52 GMT",
       "snippet": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme. ✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential. 📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more! 💙💛 Be part of the futur",
       "source": "Facebook",
-      "query": "site:facebook.com football \"U20\" coach Glasgow",
+      "query": "site:facebook.com \"BSC Glasgow\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
       "club": "BSC Glasgow",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Club watchlist"
@@ -153,17 +157,6 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "Job Alert: Lead Coach of Football Development, Caledonian Braves F.C (Scotland)\n\nCaledonian Braves FC is seeking an ambitious, motivated and forward-thinking coach to lead our U20 and Edusport programmes as part of our expanding player development pathway.\n\nAPPLY HERE: https://www.allenaremania.com/2026/06/job-alert-lead-coach-of-football-development-caledonian-braves-f-c-scotland/\n\nBased at Alliance Park, Motherwell, this is an exciting opportunity to play a key role in developing the next generation of players within one of Scotland’s most progressive football environments. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR2tZNlJhSW9rMmJ5TEpjdVRrck9HSzhNRDM1QjlCci1QZVg2YXFXcUYtSnp2cjhaT0FNby1RSGJmSDNIVkhPWXZwQTQyWk1PN1pEZlNwTXJYLXI2dkRwU0xoZnh0c09hNzdIVlZvTGZoVGk4bnJkdndMeTNBRlZNQ2JVaDh1NUZXdXY2X0VqRE1LMTYwLTN1ajAzaTcwRzdJSWRCSmxqaUlqc2pzS2JMRGpsTXI3Z1laSENUOU8yZUU2ZjFDXzZqSnAtNWZ2d0R6MUNHMmR2T3NxWGk2QkI3dlRxbFpyZw?oc=5",
-      "published": "Mon, 06 Jul 2026 07:00:00 GMT",
-      "snippet": "Job Alert: Lead Coach of Football Development, Caledonian Braves F.C (Scotland) Caledonian Braves FC is seeking an ambitious, motivated and forward-thinking coach to lead our U20 and Edusport programmes as part of our expanding player development pathway. APPLY HERE: https://www.allenaremania.com/2026/06/job-alert-lead-coach-of-football-development-caledonian-braves-f-c-scotland/ Based at Alliance Park, Motherwell, this is an exciting opportunity to play a key role in developing the next generat",
-      "source": "Facebook",
-      "query": "site:facebook.com football \"U20\" coach Glasgow",
-      "club": "",
-      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Public indexed search"
-    },
-    {
       "title": "🔵 Stalybridge Celtic have parted company with manager Jon Macken. Macken leaves after nearly two years in charge, with the club currently 17th in the NPL West Division. 📰 To read the full story, visit: www.thenpl.co.uk 📸 @pelechmedia - Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiaFN1NElxOEFqV0g4MFRlQzBDY2tORXRONWdwVHU4QzBWRUo0X1lDQ0JwNGZ2VHRPRXQ3dDNEdUQ1UUFnUnlmeDBXOWZvV2JOTUE?oc=5",
       "published": "Mon, 05 Oct 2026 07:00:00 GMT",
@@ -191,5 +184,5 @@
     "facebook": "not configured (requires approved Meta access, META_ACCESS_TOKEN and META_PAGE_IDS)",
     "instagram": "not configured (requires Meta approval, INSTAGRAM_USER_ID and META_ACCESS_TOKEN)"
   },
-  "social_api_checked_at": "2026-12-13T23:01:25.104896+00:00"
+  "social_api_checked_at": "2026-12-15T03:58:06.282909+00:00"
 }
