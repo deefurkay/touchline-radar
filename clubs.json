@@ -299,7 +299,7 @@
       "sources": [
         "https://harmonyrowyouthclub.co.uk/"
       ],
-      "distanceStatus": "Unverified — venue could not be geocoded",
+      "distanceStatus": "Unverified — geocoding unavailable",
       "distanceBasis": "8 Row Avenue, Govan, Glasgow G51 4SY"
     },
     {
@@ -790,7 +790,7 @@
     "centre": "Shawlands Cross, Glasgow",
     "radius_miles": 10.0,
     "method": "Straight-line distance from Shawlands Cross to the geocoded training venue; home ground is used only as a clearly labelled proxy where no precise training venue is recorded.",
-    "checked_at": "2026-12-16T03:03:54.301068+00:00",
+    "checked_at": "2026-12-16T18:12:52.382960+00:00",
     "provider": "OpenStreetMap Nominatim"
   }
 }
