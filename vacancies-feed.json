@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:14:15.923507+00:00",
+  "generated_at": "2026-12-17T14:32:39.730235+00:00",
   "coverage_note": "Recent candidate recruitment posts from public search-indexed results. Search query text is never used to classify a result. Results older than 180 days are excluded. Club-specific searches cover publicly indexed Facebook, Instagram and X posts where search engines expose them; this is not direct platform API access and cannot see every post. Every lead remains unverified; confirm the original post, club, team level and base within 10 miles of Shawlands. Direct social APIs run when their GitHub secrets and platform approvals are configured.",
   "query_count": 152,
   "club_watchlist_count": 34,
@@ -9,27 +9,131 @@
     "public indexed X posts",
     "club websites and news"
   ],
-  "raw_result_count": 4526,
-  "result_count": 11,
+  "raw_result_count": 3627,
+  "result_count": 9,
   "errors": [
     {
-      "query": "\"Pro Football Academy\" Glasgow South coach jobs",
+      "query": "\"U20\" football coach vacancy Glasgow OR Renfrewshire OR Paisley",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "query": "\"Stamperland FC\" coach required",
+      "query": "\"looking for a manager\" football Glasgow OR Renfrewshire OR Paisley",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "query": "\"Saint Anthony's FC\" \"first team manager\"",
+      "query": "\"assistant coach\" football vacancy Glasgow OR Renfrewshire OR Paisley",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "query": "\"first team manager vacancy\" WOSFL Scotland",
+      "query": "WOSFL \"manager wanted\" OR \"looking for a manager\" Scotland",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "site:facebook.com football \"U20\" coach Glasgow",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "site:x.com football \"U20\" coach Glasgow",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Pollok FC\" coach OR manager vacancy OR recruitment",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Stamperland FC\" coach OR vacancy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"manager leaves\" football club Glasgow vacancy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"The Ants\" \"first team manager\" Glasgow",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "query": "\"manager required\" \"West of Scotland\" football",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Castlemilk Community FC\" coach vacancy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "site:facebook.com \"Arthurlie FC\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "site:facebook.com \"Ashfield FC\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Ashfield FC\" (coach OR manager OR vacancy OR wanted)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Benburb FC\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Benburb FC\" (coach OR manager OR vacancy OR wanted)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "site:facebook.com \"Castlemilk Community FC\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Giffnock Soccer Centre\" (coach OR manager OR vacancy OR wanted)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "site:facebook.com \"Glasgow Perthshire FC\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "site:facebook.com \"Glasgow Wellington FC (The Glasgow Dukes)\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Harmony Row Youth Club\" (coach OR manager OR vacancy OR wanted)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Little Dynamos Football\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Maryhill FC\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Park Villa Football Development\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "site:facebook.com \"Petershill FC\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Pollok United\" (coach OR manager OR vacancy OR wanted)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Renfrew FC\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"St Cadoc's Youth Club\" (coach OR manager OR vacancy OR wanted)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"St Mirren FC Youth Academy\" (coach OR manager OR vacancy OR wanted)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Stamperland FC\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -38,17 +142,6 @@
     }
   ],
   "items": [
-    {
-      "title": "New Scotland boss Sébastien Pocognoli has revealed his backroom team.\n\nThe national team boss, who was appointed last month, will be assisted by Everton assistant coach Alan Irvine, who signed Pocognoli as a player when he was West Bromwich Albion manager.\n\nLuke Benstead will also join the coaching team as an assistant coach and has previously been mentored by Jose Mourinho.\n\nHe has worked for Manchester United and Everton, and was assistant coach of the Belgian national side alongside Roberto Martinez and Domenico Tedesco.\n\nCameron Campbell joins as another assistant coach, currently serving as first team coach at Tottenham Hotspur, working under Roberto De Zerbi. He was previously a professional phase coach at Rangers.\n\nGoalkeeping coach Chris Woods also joins the team. He previously held coaching positions with Everton, Manchester United, West Ham and the US national team.\n\n#scotland #news #uk #football - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTTZyQTREUHlWRVl2OGoxM2cwQUsyT0NRWmJueVBkb1Rjc3lWbl9GUXBQRFVJazFqQjNJS2xQOXZualFzV0JENDZucnk4bmptbVM0dlpaN0U4TExLVUs4dDAzTHZlUzZZVXdiV2REQi1xNFhqc3Z1alRwNkFvLWxkTDRFa0ZDZUZlcU1GUUNodjBNV3ZKcEV0MEpNNTk4bnRzVUt2NXpnUEpaWU4ybm1XWnZwcWswRVRSVjRzQWtxcGhXT29JTTQtcWR0N29fMGM2c2JQeE5pbFo5Zw?oc=5",
-      "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "snippet": "New Scotland boss Sébastien Pocognoli has revealed his backroom team. The national team boss, who was appointed last month, will be assisted by Everton assistant coach Alan Irvine, who signed Pocognoli as a player when he was West Bromwich Albion manager. Luke Benstead will also join the coaching team as an assistant coach and has previously been mentored by Jose Mourinho. He has worked for Manchester United and Everton, and was assistant coach of the Belgian national side alongside Roberto Mart",
-      "source": "Facebook",
-      "query": "site:facebook.com football \"U20\" coach Glasgow",
-      "club": "",
-      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Public indexed search"
-    },
     {
       "id": "user-reported-saint-anthonys-first-team-manager-20261103",
       "title": "Saint Anthony's FC — First Team Manager",
@@ -77,15 +170,15 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "FIRST TEAM MANAGER | APPLICATIONS OPEN\n\nSaint Anthony’s FC are inviting applications for the position of First Team Manager.\n\nBased at McKenna Park in Greater Govan  and competing in the West of Scotland Football League Third Division, we’re looking for an ambitious coach to help shape the next chapter of the Ants.\n\nWe want someone who can develop players of all ages, build an organised and competitive team, and create strong relationships with players and coaching staff.\n\nApplications are welcomed from established managers and coaches ready to take their first step into senior management. Evidence of improving players and supporting their progression is particularly important to us.\n\nThis is a voluntary role. Training takes place on Mondays and Wednesdays at Dennis Donnelly Park, Corkerhill 8:00–9:30pm.\n\nTo apply, send your football CV and a short covering statement outlining your approach and interest in the role to:\n\napplications@theants.co.uk\n\nClosing date: Sunday 15 November 2026. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdmVaN0pqMzUtUFhYWS1VQkhDaE9mVmFSQWc0ODFGd3dVeFJ6RGRUeWZSbjJLNEF2NzRLWDE2LVdDTHh2NndGVjUxUTRBdjNLelBWQmltNG1ZdVc1c3J6VzlQM1F4S2RSV1l2Ym11MWJZOFdwVzh5MlpMUy1IMHNrbTRmeHloWU9wQjhyYU83TnhnNHB2My02ekJiSXlIR0ZtU1RPRXVxQzk2akc1Sm4yY0pTY1hKNmFuRDVvcDRNcjVpWVZjVlJ6dXhLclhvUFB1TUptRFVDLXVIaHpySXc?oc=5",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "snippet": "FIRST TEAM MANAGER | APPLICATIONS OPEN Saint Anthony’s FC are inviting applications for the position of First Team Manager. Based at McKenna Park in Greater Govan and competing in the West of Scotland Football League Third Division, we’re looking for an ambitious coach to help shape the next chapter of the Ants. We want someone who can develop players of all ages, build an organised and competitive team, and create strong relationships with players and coaching staff. Applications are welcomed f",
+      "title": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED!\n\nBSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park.\n\n🌟 What's on offer?\n\n✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme.\n\n✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential.\n\n📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more!\n\n💙💛 Be part of the future of goalkeeping at BSC Glasgow! \n\n#BSCGlasgow #Glasgow #GoalkeepingCoach #FootballJobs #CoachRecruitment - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc0lPZkxSeHdBWDgwMGRYT3lHV0VtT0ZqVTZ3b0R1czZHbktpOTRad2hsdEtRQVVLSTVkd2xKbTJFV0tVbHBQSU51UHFheTdHcm1XVVhsWC1iQ1Y4d1hZQzA1VVpYM3lnVVBUaFh3eFV0cFh4SU1ncGdHdHpSM2hteFdaZ0NFdE91MFNndVoxVlI4S0JzcDdUclo2SjRsN0hxN2dNbV9KYTkyeTAxNnJ5aTBHRVJSWXZJUng0a0F4UzVzU05GWGg4dXpNVEFpMzYyRDY0RnJYRTFCT1ZF?oc=5",
+      "published": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "snippet": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme. ✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential. 📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more! 💙💛 Be part of the futur",
       "source": "Facebook",
-      "query": "site:facebook.com football \"manager wanted\" Glasgow club",
-      "club": "",
+      "query": "site:facebook.com \"BSC Glasgow\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "club": "BSC Glasgow",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Public indexed search"
+      "discovery_method": "Club watchlist"
     },
     {
       "title": "🚨 VACANCY: General Manager\n\nGSC Auldhouse Foundation - the charity behind Scotland's largest grassroots football club - are hiring a new General Manager ⤵️ \n\n🕰️ Full time\n💰 Salary dependent on experience\n🗓️ Deadline: 15 Oct\n\n➡️ More details and application form here: https://pages.giffnocksc.co.uk/jobroles/generalmanager\n\n#gscfamily - Facebook",
@@ -94,6 +187,17 @@
       "snippet": "🚨 VACANCY: General Manager GSC Auldhouse Foundation - the charity behind Scotland's largest grassroots football club - are hiring a new General Manager ⤵️ 🕰️ Full time 💰 Salary dependent on experience 🗓️ Deadline: 15 Oct ➡️ More details and application form here: https://pages.giffnocksc.co.uk/jobroles/generalmanager #gscfamily &nbsp;&nbsp; Facebook",
       "source": "Facebook",
       "query": "site:facebook.com \"Giffnock Soccer Centre\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "club": "",
+      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
+      "discovery_method": "Public indexed search"
+    },
+    {
+      "title": "🚨 HEAD COACH WANTED | BENBURB ⚽ Benburb are looking for a new Head Coach to lead their committed squad into their third season. Coaching experience and a C Licence are desirable. 📍 New Tinto Park, Govan 📩 Benburbwfc@gmail.com #SWFRecru - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ucjVmZDRUOW8tYjVVMnFxd2FURU1oSDhMVHJwZDVDLXI1U2p6UEZLcXRHSEdSN0ZfTXFqdUFJY3BvSHJuTlRFcGVFY1F5TC00ekE?oc=5",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "snippet": "🚨 HEAD COACH WANTED | BENBURB ⚽ Benburb are looking for a new Head Coach to lead their committed squad into their third season. Coaching experience and a C Licence are desirable. 📍 New Tinto Park, Govan 📩 Benburbwfc@gmail.com #SWFRecru &nbsp;&nbsp; Instagram",
+      "source": "Instagram",
+      "query": "site:instagram.com football \"coach wanted\" Glasgow",
       "club": "",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Public indexed search"
@@ -121,17 +225,6 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "GLASGOW CLAN APPOINT JACK SKILLE AS NEW HEAD COACH - Glasgow Clan",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyM1ZpWFVJZnJPVEV0MDZkRW41Z09iUGJPTXNCOHBBc0ZLcU1MNEt0OEl3TTl4SWNqU21YSENZeHd0X1RxWUZLMlRyNjFNQnVtek14VkNITC1VRTgtcDFRRVFEa1pteF84RUlzLVBvYThuMTNGWVJkRldDMA?oc=5",
-      "published": "Mon, 26 Oct 2026 18:03:35 GMT",
-      "snippet": "GLASGOW CLAN APPOINT JACK SKILLE AS NEW HEAD COACH &nbsp;&nbsp; Glasgow Clan",
-      "source": "Glasgow Clan",
-      "query": "\"assistant coach\" football vacancy Glasgow OR Renfrewshire OR Paisley",
-      "club": "",
-      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Public indexed search"
-    },
-    {
       "title": "Vacancy – Academy Coach (under-17s & Under-19s) - Queen's Park Football Club",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05V1hjTFFOVUNXY054NmlZNlFOSTJjRFVzMC1Ca3VWVmNsYXVocXJOWW1rcVc5M19kTEFFdnRtTkRFc1RNRE9tU2doN1poWGJYWlZJalIyS1h0ZHRrdk9DWFpaakMxa3diSTRPaFpVTzhOZFpoR29vQg?oc=5",
       "published": "Mon, 10 Aug 2026 17:51:19 GMT",
@@ -152,17 +245,6 @@
       "club": "",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Public indexed search"
-    },
-    {
-      "title": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED!\n\nBSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park.\n\n🌟 What's on offer?\n\n✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme.\n\n✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential.\n\n📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more!\n\n💙💛 Be part of the future of goalkeeping at BSC Glasgow! \n\n#BSCGlasgow #Glasgow #GoalkeepingCoach #FootballJobs #CoachRecruitment - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU0xQRVNkd016Q1RJbV9BTFBUSkJjdmM5d29XbS1leGFsUlRTVEktaFdoUmxFNXJ4VFNfT2ZtZVVETk9fN3VSMEpSZ0hYOUpCa1M1YmluUGYwV2NWSHBGT2E4eHcwSkhuT1B4b1FZaUlKcWNPdVBwQm5RakRtVXpvbVRyRWxJTzhoampaOGp0SnBza3lTa05HM0lQQXVyaWhBNGl6dVNieWxrdG93RDVySDZ5TnFjUWwzRURSUU1aSmJFS3ZaQ1pHLWN6eFYtaG1mWk5fNlpSZXpFUDRV?oc=5",
-      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "snippet": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED! BSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park. 🌟 What's on offer? ✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme. ✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential. 📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more! 💙💛 Be part of the futur",
-      "source": "Facebook",
-      "query": "site:facebook.com \"BSC Glasgow\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
-      "club": "BSC Glasgow",
-      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Club watchlist"
     }
   ],
   "social_api_status": {
@@ -170,5 +252,5 @@
     "facebook": "not configured (requires approved Meta access, META_ACCESS_TOKEN and META_PAGE_IDS)",
     "instagram": "not configured (requires Meta approval, INSTAGRAM_USER_ID and META_ACCESS_TOKEN)"
   },
-  "social_api_checked_at": "2026-12-16T18:14:15.994422+00:00"
+  "social_api_checked_at": "2026-12-17T14:32:39.810421+00:00"
 }
