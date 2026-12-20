@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:29:59.241283+00:00",
+  "generated_at": "2026-12-20T13:39:32.535996+00:00",
   "coverage_note": "Recent candidate recruitment posts from public search-indexed results. Search query text is never used to classify a result. Results older than 180 days are excluded. Club-specific searches cover publicly indexed Facebook, Instagram and X posts where search engines expose them; this is not direct platform API access and cannot see every post. Every lead remains unverified; confirm the original post, club, team level and base within 10 miles of Shawlands. Direct social APIs run when their GitHub secrets and platform approvals are configured.",
   "query_count": 152,
   "club_watchlist_count": 34,
@@ -9,16 +9,32 @@
     "public indexed X posts",
     "club websites and news"
   ],
-  "raw_result_count": 4419,
-  "result_count": 12,
+  "raw_result_count": 4420,
+  "result_count": 10,
   "errors": [
     {
-      "query": "site:facebook.com \"Glasgow Perthshire FC\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
+      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Muirend AFC\" (coach OR manager OR vacancy OR wanted)",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Queen's Park FC Academy\" (coach OR manager OR vacancy OR wanted)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Renfrew FC\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Little Dynamos Football official website",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Petershill FC official website",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
+    },
+    {
+      "source": "Stamperland FC official website",
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "items": [
@@ -61,17 +77,6 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "What Eddie Howe previously said about Celtic manager's job as he leaves Newcastle United - 67 Hail Hail",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEl4b3BYQXlGZ3lndkZEbmhGR05YX0FiVHF2OGRYbks5N2MwNFdXakdHTWxPRW1rTmF4VDRPMm9ySzBOc1ZKZVZScVBuNUpOSDNBQVlGeV83OWg2alJjTjRDN3dUUFgxT0tVVW03aFZFR2FkZFZmY0RLWk4xX3FIamVwbzhnNy1UNW9KWmFXd2FIQ050T2o1NGZxOWdONXJxa2dFLWVTNzRIQ3hsN3FnXzRDSGxRS24tbHp4Rw?oc=5",
-      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-      "snippet": "What Eddie Howe previously said about Celtic manager's job as he leaves Newcastle United &nbsp;&nbsp; 67 Hail Hail",
-      "source": "67 Hail Hail",
-      "query": "\"Celtic\" academy coach vacancy Glasgow",
-      "club": "",
-      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Public indexed search"
-    },
-    {
       "title": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED!\n\nBSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park.\n\n🌟 What's on offer?\n\n✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme.\n\n✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential.\n\n📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more!\n\n💙💛 Be part of the future of goalkeeping at BSC Glasgow! \n\n#BSCGlasgow #Glasgow #GoalkeepingCoach #FootballJobs #CoachRecruitment - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc0lPZkxSeHdBWDgwMGRYT3lHV0VtT0ZqVTZ3b0R1czZHbktpOTRad2hsdEtRQVVLSTVkd2xKbTJFV0tVbHBQSU51UHFheTdHcm1XVVhsWC1iQ1Y4d1hZQzA1VVpYM3lnVVBUaFh3eFV0cFh4SU1ncGdHdHpSM2hteFdaZ0NFdE91MFNndVoxVlI4S0JzcDdUclo2SjRsN0hxN2dNbV9KYTkyeTAxNnJ5aTBHRVJSWXZJUng0a0F4UzVzU05GWGg4dXpNVEFpMzYyRDY0RnJYRTFCT1ZF?oc=5",
       "published": "Thu, 29 Oct 2026 07:00:00 GMT",
@@ -81,17 +86,6 @@
       "club": "BSC Glasgow",
       "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
       "discovery_method": "Club watchlist"
-    },
-    {
-      "title": "🚨 HEAD COACH WANTED | BENBURB ⚽ Benburb are looking for a new Head Coach to lead their committed squad into their third season. Coaching experience and a C Licence are desirable. 📍 New Tinto Park, Govan 📩 Benburbwfc@gmail.com #SWFRecru - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ucjVmZDRUOW8tYjVVMnFxd2FURU1oSDhMVHJwZDVDLXI1U2p6UEZLcXRHSEdSN0ZfTXFqdUFJY3BvSHJuTlRFcGVFY1F5TC00ekE?oc=5",
-      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "snippet": "🚨 HEAD COACH WANTED | BENBURB ⚽ Benburb are looking for a new Head Coach to lead their committed squad into their third season. Coaching experience and a C Licence are desirable. 📍 New Tinto Park, Govan 📩 Benburbwfc@gmail.com #SWFRecru &nbsp;&nbsp; Instagram",
-      "source": "Instagram",
-      "query": "site:instagram.com football \"coach wanted\" Glasgow",
-      "club": "",
-      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Public indexed search"
     },
     {
       "title": "New Ross Celtic First Team are back in the Premier Division this coming season. \n\nPre season will start on Wednsday 15th of July at 7pm. \n\nIf you believe you have what it takes to be a part of our winning squad from last season and bring us to another level please contact our head coach Bryan Mullett or message this page. \n\nThe first team are also looking for coaches to join our coaching staff and a First Aid official.\n\nRelevant qualifications needed to be a part of our coaching team and any courses undertaken for the role will be reimbursed by the club. - Facebook",
@@ -165,5 +159,5 @@
     "facebook": "not configured (requires approved Meta access, META_ACCESS_TOKEN and META_PAGE_IDS)",
     "instagram": "not configured (requires Meta approval, INSTAGRAM_USER_ID and META_ACCESS_TOKEN)"
   },
-  "social_api_checked_at": "2026-12-19T13:29:59.320731+00:00"
+  "social_api_checked_at": "2026-12-20T13:39:32.600511+00:00"
 }
