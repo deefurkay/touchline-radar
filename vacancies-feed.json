@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:15:00.079451+00:00",
+  "generated_at": "2026-12-23T15:04:20.983755+00:00",
   "coverage_note": "Recent candidate recruitment posts from public search-indexed results. Search query text is never used to classify a result. Results older than 180 days are excluded. Club-specific searches cover publicly indexed Facebook, Instagram and X posts where search engines expose them; this is not direct platform API access and cannot see every post. Every lead remains unverified; confirm the original post, club, team level and base within 10 miles of Shawlands. Direct social APIs run when their GitHub secrets and platform approvals are configured.",
   "query_count": 152,
   "club_watchlist_count": 34,
@@ -9,12 +9,32 @@
     "public indexed X posts",
     "club websites and news"
   ],
-  "raw_result_count": 4355,
+  "raw_result_count": 4227,
   "result_count": 6,
   "errors": [
     {
-      "query": "\"Castlemilk Community FC\" coach vacancy",
+      "query": "\"U18\" football coach wanted Glasgow OR Renfrewshire OR Paisley",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "site:x.com football \"U20\" coach Glasgow",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Queens Park\" academy coach vacancy Glasgow",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Partick Thistle\" academy coach vacancy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"1st Touch Football\" Glasgow coach vacancy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "sportscotland jobs",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Petershill FC official website",
@@ -37,6 +57,17 @@
       "team": "Senior First Team",
       "location": "McKenna Park, Govan, Glasgow",
       "distance_miles": null
+    },
+    {
+      "title": "England assistant coach Anthony Barry in advanced talks over Ipswich vacancy - Glasgow Times",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGU1cHpiaE9lNzY1aVJuMm1tYTc3RDJ0WHRkWUQ5TEpCbkNRdFFXdUpoc2ljOFdJSXF1eWE0THQ5bXU4M1JuU3haMmFMTWRHRXZ4eTdxWURnMXZrRjRpOWtVMHI4NXdYR3ViRFZISFdxdDg3OWIyX3NzRWFwRUVjbDdmanhScXpVcFU4Wjd3MUpWcHRvZWNwM3FtVXhGVU1FcHhzNkpJUlFudmtGSEdZem55NnRVRFY0clN0a2hnMENMUQ?oc=5",
+      "published": "Tue, 22 Dec 2026 19:21:53 GMT",
+      "snippet": "England assistant coach Anthony Barry in advanced talks over Ipswich vacancy &nbsp;&nbsp; Glasgow Times",
+      "source": "Glasgow Times",
+      "query": "\"assistant coach\" football vacancy Glasgow OR Renfrewshire OR Paisley",
+      "club": "",
+      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
+      "discovery_method": "Public indexed search"
     },
     {
       "title": "🧤⚽ PAID POSITION: HEAD GOALKEEPING COACH WANTED!\n\nBSC Glasgow is looking for a passionate and experienced Head Goalkeeping Coach to lead and develop goalkeeper coaching at Peterson Park.\n\n🌟 What's on offer?\n\n✅ Paid coaching position with the opportunity to shape and lead our goalkeeper development programme.\n\n✅ Help develop the next generation of goalkeepers, building their skills, confidence and potential.\n\n📩 Interested? Get in touch at mail@bscglasgow.co.uk to find out more!\n\n💙💛 Be part of the future of goalkeeping at BSC Glasgow! \n\n#BSCGlasgow #Glasgow #GoalkeepingCoach #FootballJobs #CoachRecruitment - Facebook",
@@ -72,17 +103,6 @@
       "discovery_method": "Public indexed search"
     },
     {
-      "title": "Vacancy – Academy Coach (under-17s & Under-19s) - Queen's Park Football Club",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05V1hjTFFOVUNXY054NmlZNlFOSTJjRFVzMC1Ca3VWVmNsYXVocXJOWW1rcVc5M19kTEFFdnRtTkRFc1RNRE9tU2doN1poWGJYWlZJalIyS1h0ZHRrdk9DWFpaakMxa3diSTRPaFpVTzhOZFpoR29vQg?oc=5",
-      "published": "Mon, 10 Aug 2026 17:51:19 GMT",
-      "snippet": "Vacancy – Academy Coach (under-17s & Under-19s) &nbsp;&nbsp; Queen's Park Football Club",
-      "source": "Queen's Park Football Club",
-      "query": "\"Queens Park\" academy coach vacancy Glasgow",
-      "club": "",
-      "verification_status": "Coaching/management recruitment signal found — verify original advert, team level and base",
-      "discovery_method": "Public indexed search"
-    },
-    {
       "title": "🔵 Stalybridge Celtic have parted company with manager Jon Macken. Macken leaves after nearly two years in charge, with the club currently 17th in the NPL West Division. 📰 To read the full story, visit: www.thenpl.co.uk 📸 @pelechmedia - Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiaFN1NElxOEFqV0g4MFRlQzBDY2tORXRONWdwVHU4QzBWRUo0X1lDQ0JwNGZ2VHRPRXQ3dDNEdUQ1UUFnUnlmeDBXOWZvV2JOTUE?oc=5",
       "published": "Mon, 05 Oct 2026 07:00:00 GMT",
@@ -99,5 +119,5 @@
     "facebook": "not configured (requires approved Meta access, META_ACCESS_TOKEN and META_PAGE_IDS)",
     "instagram": "not configured (requires Meta approval, INSTAGRAM_USER_ID and META_ACCESS_TOKEN)"
   },
-  "social_api_checked_at": "2026-12-22T15:15:00.171381+00:00"
+  "social_api_checked_at": "2026-12-23T15:04:21.062951+00:00"
 }
