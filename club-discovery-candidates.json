@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T14:59:13.474895+00:00",
+  "checked_at": "2026-12-25T14:58:34.352828+00:00",
   "sources": [
     "https://www.juniorgrassrootshub.com/clubs/in/glasgow-city",
     "https://www.juniorgrassrootshub.com/football-in-glasgow",
@@ -9,7 +9,7 @@
     "https://csfa.football/club-directory/"
   ],
   "candidate_count": 155,
-  "new_candidates_this_run": 1,
+  "new_candidates_this_run": 0,
   "note": "These are screening leads, not confirmed in-radius organisations. Verify team gender/level and actual venue before promoting to clubs.json.",
   "candidates": [
     {
