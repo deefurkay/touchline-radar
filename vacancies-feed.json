@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:01:02.906264+00:00",
+  "generated_at": "2026-12-26T14:23:30.901847+00:00",
   "coverage_note": "Recent candidate recruitment posts from public search-indexed results. Search query text is never used to classify a result. Results older than 180 days are excluded. Club-specific searches cover publicly indexed Facebook, Instagram and X posts where search engines expose them; this is not direct platform API access and cannot see every post. Every lead remains unverified; confirm the original post, club, team level and base within 10 miles of Shawlands. Direct social APIs run when their GitHub secrets and platform approvals are configured.",
   "query_count": 152,
   "club_watchlist_count": 34,
@@ -9,40 +9,16 @@
     "public indexed X posts",
     "club websites and news"
   ],
-  "raw_result_count": 4160,
+  "raw_result_count": 4151,
   "result_count": 7,
   "errors": [
     {
-      "query": "\"Pro Football Academy – Glasgow South\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Rossvale FC\" (coach OR manager OR vacancy OR wanted)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Rutherglen Glencairn\" (coach OR manager OR \"looking for\" OR wanted OR vacancy OR recruitment)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"St Mirren FC Youth Academy\" (coach OR manager OR vacancy OR wanted)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Stamperland FC\" (coach OR manager OR vacancy OR wanted)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "(site:instagram.com OR site:x.com OR site:twitter.com) \"Vale of Clyde FC\" (coach OR manager OR vacancy OR wanted)",
+      "query": "site:facebook.com \"The W Academy\" (coach OR manager OR \"looking for\" OR wanted OR recruitment)",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "sportscotland jobs",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Partick Thistle FC · First Team & Thistle Weir Youth Academy official website",
-      "error": "The read operation timed out"
     },
     {
       "source": "Petershill FC official website",
@@ -138,5 +114,5 @@
     "facebook": "not configured (requires approved Meta access, META_ACCESS_TOKEN and META_PAGE_IDS)",
     "instagram": "not configured (requires Meta approval, INSTAGRAM_USER_ID and META_ACCESS_TOKEN)"
   },
-  "social_api_checked_at": "2026-12-25T15:01:02.973006+00:00"
+  "social_api_checked_at": "2026-12-26T14:23:30.968681+00:00"
 }
